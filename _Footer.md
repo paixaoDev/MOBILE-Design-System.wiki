@@ -1,0 +1,1 @@
+fotter da pagina
