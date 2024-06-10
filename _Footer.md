@@ -1,1 +1,1 @@
-fotter da pagina
+Gostaria de ajudar a criar este projeto, não tenha medo! Busque na nossa pagina de issues uma forma de nos ajudar e crie sua MR seguindo nossas metricas!
