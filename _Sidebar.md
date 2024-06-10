@@ -2,3 +2,4 @@ Esta documentação é constantemente atualizada, se você encontrar algo que n�
 
 Novas paginas:
  - **[tokens](https://github.com/paixaoDev/MOBILE-Design-System/wiki/Design-Tokens)**
+ - **[components](https://github.com/paixaoDev/MOBILE-Design-System/wiki/Components)**
