@@ -2,8 +2,6 @@ Tokens são como variáveis que são usadas para construir os componentes de um 
 
 Os tokens deste design system usam principalmente o [builder de temas do material design](https://material-foundation.github.io/material-theme-builder/), principalmente para manter a utilização das cores dinâmicas e para facilitar a criação de uma folha de temas com o builder do material design.
 
-## Design Tokens
-
 ### Tokens de cor
 Os tokens de cor que são usados pela folha de tema do material design são esses:   
 
