@@ -2,12 +2,6 @@ Componentes são partes de código reutilizáveis dentro do seu sistema e eles s
 
 # Componentes
 
-## Text
-
-## Icons
-
-## Buttons
-
 ## Cards
 
 ### Card Exhibition (_ver. 1.0.0_)
