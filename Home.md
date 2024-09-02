@@ -1,6 +1,6 @@
-Muito bem, acredito que você veio para duas coisas, saber como utilizar este design system, ou como contribuir! Esta Wiki é para te ajudar com as duas coisas, então vamos juntos trabalhar para atingir seu objetivo!
+Very well, I believe you came here for two things, to know how to use this design system, or how to contribute! This Wiki is to help you with both things, so let's work together to achieve your goal!
 
-O primeiro lugar que eu acredito que vale você dar uma olhada é nossa **pagina de tokens**, para entender como esse design system funciona é importante conhecer um pouco sobre compose, design atomico e design system!
+The first place I think is worth checking out is our **tokens page**, to understand how this design system works it's important to know a little about compose, atomic design and design system!
 
-Temos nossa pagina de componentes também, lá você consegue ver quais componentes foram criados, sua versão e issues relacionadas para futuras atualizações.
+We also have our components page, there you can see which components were created, their version and related issues for future updates.
 
