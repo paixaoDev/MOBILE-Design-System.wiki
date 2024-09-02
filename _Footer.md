@@ -1,1 +1,1 @@
-Gostaria de ajudar a criar este projeto, não tenha medo! Busque na nossa pagina de issues uma forma de nos ajudar e crie sua MR seguindo nossas metricas!
+If you would like to help create this project, don't be afraid! Search our issues page for a way to help us and create your MR following our metrics!
