@@ -1,13 +1,13 @@
-Tokens são como variáveis que são usadas para construir os componentes de um design system, eles podem ser cores, tamanhos entre diversos outros valores.
+Tokens are like variables that are used to build the components of a design system, they can be colors, sizes, among many other values.
 
-Os tokens deste design system usam principalmente o [builder de temas do material design](https://material-foundation.github.io/material-theme-builder/), principalmente para manter a utilização das cores dinâmicas e para facilitar a criação de uma folha de temas com o builder do material design.
+The tokens in this design system primarily use the [Material Design Theme Builder](https://material-foundation.github.io/material-theme-builder/), mainly to maintain the use of dynamic colors and to make it easier to create a theme sheet with the Material Design builder.
 
-### Tokens de cor
-Os tokens de cor que são usados pela folha de tema do material design são esses:   
+### Color Tokens
+The color tokens that are used by the material design theme sheet are these: 
 
 <img width="864" alt="Captura de Tela 2024-06-10 às 19 21 41" src="https://github.com/paixaoDev/MOBILE-Design-System/assets/58302592/45dd5f02-6b0d-48b6-89e7-d0cc10390bff">
 
 <img width="858" alt="Captura de Tela 2024-06-10 às 19 21 57" src="https://github.com/paixaoDev/MOBILE-Design-System/assets/58302592/0c92a035-8733-474f-a162-a803ded16bec">
 
-### Tokens de Corner  
-Os tokens de tamanho de canto são usados para modificar o canto dos botões e outros shapes criados pelo componente, estes também são puxados pelos tokens do material, para facilitar qualquer mudança.
+### Corner Tokens
+The corner size tokens are used to modify the corner of buttons and other shapes created by the component, these are also pulled by the material tokens, to facilitate any changes.
